@@ -25,6 +25,14 @@ Download `index.html` and open it. There is nothing to install.
 
 This is an alpha: expect rough edges. [Report a problem](https://github.com/pacslim/hatchlands/issues).
 
+## And now, a word from our sponsor: us
+
+[![Hatchlands: four eggs with big eyes and wide grins in the grass](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-hatchlands.jpg)](https://pacslim.github.io/hatchlands/)
+
+*Hatch an egg. Teach it a word. Get ignored by something cute.*
+
+More adverts, all for free things, are on [the toolkit of the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads).
+
 ## Credits and licence
 Brain learning, instincts and chemical decay are partly ported from [openc2e](https://github.com/openc2e/openc2e), the open-source engine for the Creatures games. openc2e is under LGPL-2.1, so Hatchlands is too: see [LICENSE](LICENSE). Hatchlands contains no art or data from the Creatures games and is not connected to its makers.
 
